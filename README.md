@@ -6,22 +6,6 @@ I work with C++ and Python on search algorithms, data analysis and model evaluat
 
 ## Selected Projects
 
-### 15-Puzzle Solver
-
-UIUC CS 225 coursework · Fall 2026 · Private code ([course policy](https://courses.grainger.illinois.edu/cs225/fa2026/policy/syllabus/))
-
-- **Tools** — C++, STL, breadth-first search (BFS), A* search
-- **Approach** — I compared BFS with A* using Manhattan distance on 100 distinct boards, each generated with 12 random moves from the solved position.
-- **Results** — Both solvers found equally short paths on every board. Across this sample, A* processed 930 states and BFS processed 111,844. I verified every move in both sets of paths.
-
-### Maze Generator and Solver
-
-UIUC CS 225 coursework · Fall 2026 · Private code ([course policy](https://courses.grainger.illinois.edu/cs225/fa2026/policy/syllabus/))
-
-- **Tools** — C++, STL, union-find, breadth-first search
-- **Approach** — I used randomized Kruskal's algorithm to generate mazes and BFS to find a path to the farthest reachable cell on the bottom row.
-- **Results** — All 100 randomly generated 30 × 20 mazes had 599 passages. Every solution reached the bottom row without crossing a wall.
-
 ### Airline Customer Feedback Classification
 
 UIUC CS 307 final project · Fall 2026 · [Repository](https://github.com/hotpotatochip/airline-feedback)
